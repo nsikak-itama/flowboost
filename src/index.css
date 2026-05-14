@@ -66,8 +66,9 @@ header{
 }
 
 .items{
-    padding: 1em 2em;
-    
+    width: 85%;
+    margin: 0 auto;
+    padding: 1em 0em;
 }
 
 
@@ -82,14 +83,12 @@ a{
 
 .actions{
     gap: 1em;
-    margin-top: 1em;
 }
 
 .actions > *{
     align-items: center;
     padding: .8em 2em;
     border-radius: 10em;
-    text-align: center;
 }
 
 
@@ -371,14 +370,14 @@ nav {
 }
 
 .items{
-    width: 95%;
+    width: 85%;
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
+    align-items: center;
 }
 
 .items > *{
-    display: flex;
 }
 
 .anchors{
@@ -396,15 +395,10 @@ nav {
 
 
 .actions{
-
-    margin-top: 0;
+    display: flex;
 }
 
-.actions > *{
-    align-items: center;
-    padding: .8em 2em;
-    border-radius: 10em;
-}
+
 
 .menu-icon{
     display: none;
