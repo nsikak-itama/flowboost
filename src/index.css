@@ -1,9 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 @import "tailwindcss";
 
-@theme{
-    --color-bg: 255 255 255; 
-}
+
 
 
 :root {
@@ -15,10 +13,8 @@
   
   font-synthesis: none;
   text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
 }
-
+ 
 *{
   box-sizing: border-box;
   font-family: "Inter", Arial, sans-serif;
