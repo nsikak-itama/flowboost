@@ -1,4 +1,4 @@
-import Flowboost from "../src/assets/Flowboost.svg"
+import Flowboost from "../src/assets/FlowBoost.svg"
 import Menu from "../src/assets/bars-solid-full.svg"
 
 
